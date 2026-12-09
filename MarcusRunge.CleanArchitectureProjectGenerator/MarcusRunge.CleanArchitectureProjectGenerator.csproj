@@ -31,7 +31,7 @@
 
 		<Copyright>© 2026 Marcus Runge</Copyright>
 
-		<Version>1.4.6</Version>
+		<Version>1.4.7</Version>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -44,7 +44,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="MessagePack" Version="3.1.12" />
+		<PackageReference Include="MessagePack" Version="4.0.0" />
 		<PackageReference Include="Microsoft.VisualStudio.SDK" Version="18.12.1606" ExcludeAssets="runtime" />
 		<PackageReference Include="Microsoft.VSSDK.BuildTools" Version="18.12.1606">
 			<PrivateAssets>all</PrivateAssets>
